@@ -1,0 +1,174 @@
+[
+    {
+        "feature": "Contract_Month-to-month",
+        "importance": 0.19496101018087642
+    },
+    {
+        "feature": "tenure",
+        "importance": 0.09364476228136355
+    },
+    {
+        "feature": "Contract_Two year",
+        "importance": 0.0912934206135611
+    },
+    {
+        "feature": "OnlineSecurity_No",
+        "importance": 0.08622678573236915
+    },
+    {
+        "feature": "InternetService_Fiber optic",
+        "importance": 0.06033914847089327
+    },
+    {
+        "feature": "TechSupport_No",
+        "importance": 0.05935078856755382
+    },
+    {
+        "feature": "TotalCharges",
+        "importance": 0.0544353980904664
+    },
+    {
+        "feature": "PaymentMethod_Electronic check",
+        "importance": 0.041659118315116324
+    },
+    {
+        "feature": "MonthlyCharges",
+        "importance": 0.0359623006416589
+    },
+    {
+        "feature": "charges_per_tenure",
+        "importance": 0.030805661174965374
+    },
+    {
+        "feature": "Contract_One year",
+        "importance": 0.02640772464067709
+    },
+    {
+        "feature": "charge_ratio",
+        "importance": 0.025750424891201096
+    },
+    {
+        "feature": "OnlineBackup_No",
+        "importance": 0.023917645404341645
+    },
+    {
+        "feature": "InternetService_DSL",
+        "importance": 0.018993458263476246
+    },
+    {
+        "feature": "DeviceProtection_No internet service",
+        "importance": 0.017394615242640726
+    },
+    {
+        "feature": "StreamingMovies_No internet service",
+        "importance": 0.016086511872458964
+    },
+    {
+        "feature": "InternetService_No",
+        "importance": 0.013968838486329023
+    },
+    {
+        "feature": "OnlineSecurity_No internet service",
+        "importance": 0.01380014274672889
+    },
+    {
+        "feature": "OnlineSecurity_Yes",
+        "importance": 0.012912709815851098
+    },
+    {
+        "feature": "TechSupport_Yes",
+        "importance": 0.01219012161229633
+    },
+    {
+        "feature": "TechSupport_No internet service",
+        "importance": 0.008605847391994614
+    },
+    {
+        "feature": "OnlineBackup_No internet service",
+        "importance": 0.007770562098543659
+    },
+    {
+        "feature": "total_services_subscribed",
+        "importance": 0.0075360936501955595
+    },
+    {
+        "feature": "StreamingTV_No internet service",
+        "importance": 0.006940757572044542
+    },
+    {
+        "feature": "DeviceProtection_No",
+        "importance": 0.006812383038381611
+    },
+    {
+        "feature": "PaperlessBilling",
+        "importance": 0.006069933799880292
+    },
+    {
+        "feature": "OnlineBackup_Yes",
+        "importance": 0.003547893677357342
+    },
+    {
+        "feature": "DeviceProtection_Yes",
+        "importance": 0.0024782756699705403
+    },
+    {
+        "feature": "StreamingMovies_Yes",
+        "importance": 0.002364783203593544
+    },
+    {
+        "feature": "StreamingMovies_No",
+        "importance": 0.0018160594508773924
+    },
+    {
+        "feature": "PaymentMethod_Credit card (automatic)",
+        "importance": 0.0017145673191187956
+    },
+    {
+        "feature": "PaymentMethod_Bank transfer (automatic)",
+        "importance": 0.0017102944406547627
+    },
+    {
+        "feature": "StreamingTV_Yes",
+        "importance": 0.0016793424585815405
+    },
+    {
+        "feature": "Dependents",
+        "importance": 0.0016134881588332599
+    },
+    {
+        "feature": "MultipleLines_Yes",
+        "importance": 0.001433970231177278
+    },
+    {
+        "feature": "Partner",
+        "importance": 0.001269189869669815
+    },
+    {
+        "feature": "SeniorCitizen",
+        "importance": 0.0011583432895631114
+    },
+    {
+        "feature": "MultipleLines_No",
+        "importance": 0.0010875809870170199
+    },
+    {
+        "feature": "PaymentMethod_Mailed check",
+        "importance": 0.0010868646252702597
+    },
+    {
+        "feature": "MultipleLines_No phone service",
+        "importance": 0.0008784288062356258
+    },
+    {
+        "feature": "StreamingTV_No",
+        "importance": 0.0008779445873931325
+    },
+    {
+        "feature": "gender",
+        "importance": 0.0008630083104645594
+    },
+    {
+        "feature": "PhoneService",
+        "importance": 0.0005838003183562669
+    }
+]

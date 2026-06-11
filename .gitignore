@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Data Files (Avoid uploading large CSVs to GitHub)
+data/raw/
+data/processed/
+
+# Model Files (Optional, but best to avoid binary files in Git)
+models/*.joblib
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,95 @@
+{
+    "best_model_name": "Random Forest (Weighted)",
+    "results": {
+        "Logistic Regression (Weighted)": {
+            "accuracy": 0.7423704755145494,
+            "precision": 0.5095652173913043,
+            "recall": 0.7834224598930482,
+            "f1_score": 0.6174920969441517,
+            "roc_auc": 0.8472551602986386,
+            "confusion_matrix": [
+                [
+                    753,
+                    282
+                ],
+                [
+                    81,
+                    293
+                ]
+            ],
+            "best_params": "Default"
+        },
+        "Random Forest (Weighted)": {
+            "accuracy": 0.7366926898509581,
+            "precision": 0.5024793388429752,
+            "recall": 0.8128342245989305,
+            "f1_score": 0.6210418794688458,
+            "roc_auc": 0.8406533364333876,
+            "confusion_matrix": [
+                [
+                    734,
+                    301
+                ],
+                [
+                    70,
+                    304
+                ]
+            ],
+            "best_params": "{'n_estimators': 200, 'min_samples_split': 5, 'max_depth': 5}"
+        },
+        "Random Forest (SMOTE)": {
+            "accuracy": 0.7686302342086586,
+            "precision": 0.551063829787234,
+            "recall": 0.6925133689839572,
+            "f1_score": 0.6137440758293838,
+            "roc_auc": 0.8358689193727555,
+            "confusion_matrix": [
+                [
+                    824,
+                    211
+                ],
+                [
+                    115,
+                    259
+                ]
+            ],
+            "best_params": "{'n_estimators': 100, 'min_samples_split': 5, 'max_depth': 10}"
+        },
+        "XGBoost (Weighted)": {
+            "accuracy": 0.7530163236337828,
+            "precision": 0.5227272727272727,
+            "recall": 0.7994652406417112,
+            "f1_score": 0.6321353065539113,
+            "roc_auc": 0.8415291017592808,
+            "confusion_matrix": [
+                [
+                    762,
+                    273
+                ],
+                [
+                    75,
+                    299
+                ]
+            ],
+            "best_params": "{'n_estimators': 200, 'max_depth': 5, 'learning_rate': 0.01}"
+        },
+        "XGBoost (SMOTE)": {
+            "accuracy": 0.7828246983676366,
+            "precision": 0.5862944162436549,
+            "recall": 0.6176470588235294,
+            "f1_score": 0.6015625,
+            "roc_auc": 0.8391730605285592,
+            "confusion_matrix": [
+                [
+                    872,
+                    163
+                ],
+                [
+                    143,
+                    231
+                ]
+            ],
+            "best_params": "{'n_estimators': 100, 'max_depth': 5, 'learning_rate': 0.1}"
+        }
+    }
+}
